@@ -1,0 +1,615 @@
+@media(max-width:1300px) {
+    .mybtn {
+        background-color: white;
+        border: 0px;
+        font-size: 25px;
+        width: 200px;
+        font-weight: 600;
+    }
+
+    .myh {
+        font-size: 40px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    #myid {
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+        text-align: start;
+        top: 120px;
+        left: 240px;
+    }
+
+    #myvilla {
+        margin-left: 200px;
+        font-size: 40px;
+    }
+
+    .play {
+        top: 200px;
+        left: 450px;
+    }
+
+    .mysec3 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .properties {
+        grid-template-columns: 1fr;
+    }
+
+    .single {
+        width: 100%;
+    }
+
+    .mycontact {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width:950px) {
+    .mybtn {
+        font-size: 25px;
+        width: 200px;
+        font-weight: 600;
+
+    }
+
+    .myh {
+        font-size: 30px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    #myid {
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+        text-align: start;
+        top: 70px;
+        left: 200px;
+    }
+
+    #myvilla {
+        margin-left: 150px;
+        font-size: 40px;
+    }
+
+    .mysec1 {
+        grid-template-columns: 1fr;
+        height: auto;
+        text-align: center;
+    }
+
+    .play {
+        top: 200px;
+        left: 330px;
+    }
+
+    .mysec3 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mysec4 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .myh3 {
+        font-size: 25px;
+    }
+
+    .myh4 {
+        font-size: 15px;
+    }
+
+    .mysec5 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mydiv11 {
+        height: auto;
+    }
+
+    .mydiv15 {
+        height: auto;
+    }
+
+    .myima {
+        height: auto;
+    }
+
+    .mysec6 {
+        grid-template-columns: 1fr;
+    }
+
+    .mysec7 {
+        grid-template-columns: 1fr;
+
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+    }
+
+    .ph {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .mysec9 {
+        margin-top: 1450px;
+        height: auto;
+        width: 100%;
+    }
+
+    .myh12 {
+        padding-left: 15px;
+        padding-bottom: 20px;
+    }
+
+    .mysecp {
+        grid-template-columns: 1fr;
+    }
+
+    .properties {
+        grid-template-columns: 1fr;
+    }
+
+    .single {
+        width: 100%;
+    }
+
+    .mycontact {
+        grid-template-columns: 1fr;
+    }
+
+    .phc {
+        width: 100%;
+    }
+
+    .phc1 {
+        width: 100%;
+    }
+}
+
+@media(max-width:770px) {
+    .mybtn {
+        font-size: 15px;
+        width: 150px;
+        font-weight: 600;
+
+    }
+
+    .myh {
+        font-size: 15px;
+    }
+
+    #myid {
+        bottom: 0px;
+        right: 0px;
+        text-align: start;
+        top: 40px;
+        left: 150px;
+    }
+
+    #myvilla {
+        margin-left: 100px;
+        font-size: 40px;
+    }
+
+    .mysec1 {
+        grid-template-columns: 1fr;
+        height: auto;
+        text-align: center;
+    }
+
+    .myimg {
+        width: 100%;
+    }
+
+    .pic {
+        height: 500px;
+    }
+
+    .play {
+        top: 200px;
+        left: 220px;
+    }
+
+    .mybp2 {
+        margin-top: 10px;
+    }
+
+    .mysec3 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mysec4 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .myh3 {
+        font-size: 20px;
+    }
+
+    .myh4 {
+        font-size: 12px;
+    }
+
+    .mysec5 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mydiv11 {
+        height: auto;
+    }
+
+    .mydiv15 {
+        height: auto;
+    }
+
+    .myima {
+        height: auto;
+        width: 100%;
+    }
+
+    .myh7 {
+        font-size: 35px;
+    }
+
+    .mysec6 {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .mysec7 {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .myimage {
+        height: 50%;
+        width: 100%;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+    }
+
+    .ph {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .mysecp {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .properties {
+        grid-template-columns: 1fr;
+    }
+
+    .single {
+        width: 100%;
+    }
+
+    .mycontact {
+        grid-template-columns: 1fr;
+    }
+
+    .phc {
+        width: 100%;
+    }
+
+    .phc1 {
+        width: 100%;
+    }
+}
+
+
+@media(max-width:550px) {
+    .mybtn {
+        font-size: 15px;
+        width: 150px;
+        font-weight: 600;
+
+    }
+
+    .myh {
+        font-size: 15px;
+    }
+
+    #myid {
+        top: 40px;
+        left: 70px;
+    }
+
+    #myvilla {
+        margin-left: 50px;
+        font-size: 40px;
+    }
+
+    .mysec1 {
+        grid-template-columns: 1fr;
+        height: auto;
+        text-align: center;
+    }
+
+    .myimg {
+        width: 100%;
+    }
+
+    .bg {
+        font-size: 35px;
+    }
+
+    .pic {
+        height: 400px;
+    }
+
+    .play {
+        top: 150px;
+        left: 200px;
+    }
+
+    .mybp {
+        font-size: 15px;
+        width: 150px;
+    }
+
+    .myph {
+        color: white;
+        font-size: 35px;
+    }
+
+    .mybp2 {
+        margin-top: 10px;
+    }
+
+    .mysec3 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mysec4 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .myh3 {
+        font-size: 18px;
+    }
+
+    .myh4 {
+        font-size: 10px;
+    }
+
+    .mydiv8 {
+        font-size: 20px;
+        padding-top: 20px;
+    }
+
+    .mysec5 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mydiv11 {
+        height: auto;
+    }
+
+    .mydiv15 {
+        height: auto;
+    }
+
+    .myima {
+        height: auto;
+        width: 100%;
+    }
+
+    .myh7 {
+        font-size: 25px;
+        font-weight: 650;
+    }
+
+    .mysec6 {
+        grid-template-columns: 1fr;
+        width: 100%;
+
+    }
+
+    .mysec7 {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .properties {
+        grid-template-columns: 1fr;
+    }
+
+    .single {
+        width: 100%;
+    }
+
+    .mycontact {
+        grid-template-columns: 1fr;
+    }
+
+    .phc {
+        width: 100%;
+    }
+
+    .phc1 {
+        width: 100%;
+    }
+}
+
+@media(max-width:450px) {
+    .mybtn {
+        font-size: 10px;
+        width: 100px;
+    }
+
+    .myh {
+        font-size: 15px;
+    }
+
+    #myid {
+        text-align: start;
+        top: 20px;
+        left: 70px;
+    }
+
+    #myvilla {
+        margin-left: 20px;
+        font-size: 40px;
+    }
+
+    .mysec1 {
+        grid-template-columns: 1fr;
+        height: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .myimg {
+        width: 100%;
+    }
+
+    .bg {
+        font-size: 25px;
+    }
+
+    .pic {
+        height: 350px;
+    }
+
+    .play {
+        top: 120px;
+        left: 160px;
+
+    }
+
+    .mybp {
+        font-size: 12px;
+        width: 120px;
+    }
+
+    .myph {
+        color: white;
+        font-size: 20px;
+    }
+
+    .mybp2 {
+        margin-top: 10px;
+    }
+
+    .mysec3 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mysec4 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .myh3 {
+        font-size: 25px;
+    }
+
+    .myh4 {
+        font-size: 15px;
+    }
+
+    .mydiv8 {
+        font-size: 15px;
+        padding-top: 25px;
+    }
+
+    .mysec5 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mydiv11 {
+        height: auto;
+    }
+
+    .mydiv15 {
+        height: auto;
+    }
+
+    .myima {
+        height: auto;
+        width: 100%;
+    }
+
+    .myh7 {
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .mysec6 {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .mysec7 {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .mydiv18 {
+        height: 600px;
+    }
+
+    .mydiv19 {
+        height: 600px;
+    }
+
+    .mydiv20 {
+        height: 600px;
+    }
+
+    .mysec9 {
+        margin-top: 1500px;
+        height: auto;
+        width: 100%;
+    }
+
+    .mysecp {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .mysec10 {
+        margin-top: 50px;
+        height: auto;
+        width: 100%;
+    }
+
+    .myh12 {
+        padding-left: 15px;
+        padding-bottom: 20px;
+    }
+
+    .properties {
+        grid-template-columns: 1fr;
+    }
+
+    .single {
+        width: 100%;
+    }
+}

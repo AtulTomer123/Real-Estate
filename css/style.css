@@ -1,0 +1,872 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: white;
+}
+
+#myvilla {
+    margin-left: 200px;
+    font-size: 40px;
+}
+
+#mynav {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.myhr {
+    width: 90%;
+    margin: auto;
+}
+
+#myimg {
+    position: relative;
+}
+
+#myid {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    text-align: start;
+    top: 220px;
+    left: 240px;
+}
+
+.mysp {
+    color: rgb(194, 35, 35);
+}
+
+.mybtn {
+    background-color: white;
+    border: 0px;
+    font-size: 25px;
+    width: 200px;
+    font-weight: 600;
+}
+
+.myh {
+    font-size: 60px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.mysec1 {
+    width: 90%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 30px;
+    gap: 20px;
+    height: 600px;
+}
+
+.mysp1 {
+    font-size: 25px;
+    color: rgb(57, 99, 99);
+    font-weight: bold;
+}
+
+.myh1 {
+    font-size: 45px;
+    font-weight: 650;
+    padding-top: 10px;
+}
+
+.mydetails {
+    font-size: 15px;
+    color: black;
+    padding-top: 20px;
+
+}
+
+.mysummary {
+    font-size: 20px;
+}
+
+.myimg {
+    height: 550px;
+}
+
+.mydiv3 {
+    background-color: white;
+    height: 550px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+
+}
+
+.apart {
+    margin-top: 30px;
+    margin-left: 50px;
+    display: flex;
+    flex-direction: row;
+}
+
+.myh2 {
+    padding-left: 70px;
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.myft {
+    padding-left: 70px;
+}
+
+.mysec2 {
+    height: 600px;
+    width: 100%;
+    background-image: url(images/im1.jpg);
+    background-size: 100% 100%;
+    text-align: center;
+}
+
+.myview {
+    color: rgb(222, 146, 146);
+    font-size: 25px;
+    padding-top: 100px;
+    font-weight: 600;
+}
+
+.bg {
+    color: white;
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.mypic {
+    padding-top: 10px;
+    height: 500px;
+    width: 90%;
+    position: relative;
+    text-align: center;
+}
+
+.pic {
+    height: 500px;
+    width: 90%;
+    position: relative;
+}
+
+.play {
+    position: absolute;
+    top: 250px;
+    left: 600px;
+    background-color: white;
+    border-radius: 150px;
+}
+
+.mypro {
+    background-image: url("../images/p1.jpg");
+    background-size: 100% 100%;
+    height: 400px;
+    text-align: center;
+}
+
+.mybp {
+    font-size: 20px;
+    background-color: white;
+    border: none;
+    margin-top: 100px;
+    height: 40px;
+    width: 220px;
+}
+
+.myph {
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    padding-top: 40px;
+}
+
+.myp1 {
+    text-align: center;
+    margin-top: 50px;
+    gap: 20px;
+
+}
+
+.mybp1 {
+    background-color: rgb(222, 26, 26);
+    color: white;
+    height: 40px;
+    width: 150px;
+    border: transparent;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.mybp1:hover {
+    color: black;
+}
+
+.mybp2 {
+    background-color: #1e1e1e;
+    color: white;
+    height: 40px;
+    width: 150px;
+    border: transparent;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+
+.mybp2:hover {
+    color: black;
+    background-color: white;
+}
+
+.mypro1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.myip {
+    border-radius: 10px;
+}
+
+.mysec3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 230px;
+    gap: 30px;
+}
+
+.mydiv6 {
+    background-color: #ffeee9;
+    height: 100px;
+    border-radius: 10px;
+    padding-left: 50px;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.mydiv7 {
+    font-size: 50px;
+    color: red;
+    font-weight: 800;
+    padding-top: 12px;
+}
+
+.mydiv8 {
+    font-size: 25px;
+    padding-left: 60px;
+    padding-top: 10px;
+    font-weight: 750;
+}
+
+.mysec4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
+}
+
+.myh4 {
+    color: #684338;
+    font-size: 25px;
+}
+
+.myh3 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.mydiv10 {
+    padding-top: 80px;
+    padding-left: 40px;
+}
+
+.mybtn1 {
+    background-color: rgb(222, 26, 26);
+    color: white;
+    height: 40px;
+    width: 150px;
+    border: transparent;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.mybtn1:hover {
+    color: black;
+}
+
+.mybtn2 {
+    background-color: #1e1e1e;
+    color: white;
+    height: 40px;
+    width: 150px;
+    border: transparent;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 10px;
+    padding-bottom: 4px;
+}
+
+.mybtn2:hover {
+    color: black;
+    background-color: white;
+}
+
+.mybtn3 {
+    background-color: #1e1e1e;
+    color: white;
+    height: 40px;
+    width: 150px;
+    border: transparent;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 10px;
+    padding-bottom: 4px;
+}
+
+.mybtn3:hover {
+    color: black;
+    background-color: white;
+}
+
+.mysec5 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 40px;
+
+}
+
+.mydiv11 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: white;
+    padding-left: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    margin-top: 10px;
+    height: 420px;
+}
+
+.mydiv12 {
+    font-size: 20px;
+    padding-top: 25px;
+}
+
+.mydiv13 {
+    font-size: 25px;
+    padding-bottom: 10px;
+    font-weight: 700;
+    padding-left: 50px;
+    padding-top: 22px;
+}
+
+.mydiv15 {
+    background-color: #ffeee9;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding-left: 10px;
+    padding-right: 5px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    height: 420px;
+}
+
+.myh5 {
+    font-size: 25px;
+    font-weight: 700;
+    padding-top: 20px;
+}
+
+.mypa {
+    font-size: 18px;
+}
+
+.mypa1 {
+    font-size: 18px;
+}
+
+.mydiv16 {
+    text-align: center;
+}
+
+.mybtn4 {
+    background-color: #1e1e1e;
+    height: 40px;
+    font-size: 25px;
+    color: white;
+    width: 200px;
+    border-radius: 20px;
+    border: none;
+    padding-bottom: 4px;
+}
+
+.myima {
+    height: 450px;
+}
+
+.mydiv17 {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.myh6 {
+    color: brown;
+    font-size: 20px;
+}
+
+.myh7 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.a {
+    color: black;
+}
+
+.mysec6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 80px;
+    margin: auto;
+    width: 85%;
+    gap: 20px;
+}
+
+.myimage {
+    border-radius: 10px;
+    height: 270px;
+    width: 100%;
+}
+
+.mydiv18 {
+    background-color: #ffeee9;
+    padding-left: 35px;
+    padding-right: 25px;
+    padding-top: 30px;
+    border-radius: 10px;
+    height: 560px;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 10px;
+}
+
+.main1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 10px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.main2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-top: 10px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.part {
+    background-color: #fbd9cf;
+    width: 100px;
+    padding-left: 10px;
+    color: #1e1e1e;
+    border-radius: 5px;
+    margin-top: 8px;
+    padding-top: 5px;
+}
+
+.part1 {
+    padding-left: 40px;
+    font-size: 29px;
+    color: red;
+    font-weight: 600;
+}
+
+.basic {
+    font-size: 20px;
+    font-weight: 700;
+    padding-top: 10px;
+}
+
+.mydiv19 {
+    background-color: #ffeee9;
+    padding-left: 35px;
+    padding-right: 25px;
+    padding-top: 30px;
+    border-radius: 10px;
+    height: 560px;
+}
+
+.mydiv20 {
+    background-color: #ffeee9;
+    padding-left: 35px;
+    padding-right: 25px;
+    padding-top: 30px;
+    border-radius: 10px;
+    height: 560px;
+}
+
+.basicb {
+    text-align: center;
+}
+
+.mybtn5 {
+    background-color: #1e1e1e;
+    height: 40px;
+    font-size: 25px;
+    color: white;
+    width: 200px;
+    border-radius: 20px;
+    border: none;
+    padding-bottom: 4px;
+}
+
+.mysec7 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 80px;
+    margin: auto;
+    width: 85%;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.mysec8 {
+    background-image: url(images/pi.jpg);
+    height: 500px;
+    background-size: 100% 100%;
+    margin-top: 80px;
+}
+
+.myh8 {
+    text-align: center;
+    font-size: 20px;
+    color: rgb(79, 184, 184);
+    padding-top: 100px;
+}
+
+.myh9 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    color: white;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.footer1 iframe {
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.footer2 {
+    background-color: white;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    height: 700px;
+    margin-top: 10px;
+    border-radius: 15px;
+    padding-left: 40px;
+    padding-top: 50px;
+    padding-right: 40px;
+}
+
+#name {
+    width: 100%;
+    background-color: #f6f6f6;
+    color: #3a3a3a;
+    border: none;
+    height: 40px;
+    border-radius: 8px;
+    padding-left: 25px;
+    font-size: 25px;
+    margin-top: 8px;
+
+}
+
+.myl {
+    margin-top: 50px;
+}
+
+.myl1 {
+    margin-top: 50px;
+}
+
+.myl2 {
+    margin-top: 50px;
+}
+
+#name1 {
+    width: 100%;
+    background-color: #f6f6f6;
+    color: #3a3a3a;
+    border: none;
+    height: 35px;
+    border-radius: 20px;
+    font-size: 25px;
+    height: 150px;
+    padding-left: 25px;
+    padding-bottom: 110px;
+}
+
+.mybtn6 {
+    font-size: 25px;
+    margin-top: 40px;
+    background-color: #1e1e1e;
+    border: none;
+    color: white;
+    width: 200px;
+    border-radius: 20px;
+    padding-bottom: 2px;
+    height: 40px;
+}
+
+
+.ph {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.ph1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-right: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    margin-top: 30px;
+    border-radius: 10px;
+    padding-top: 50px;
+    height: 160px;
+}
+
+.myh10 {
+    font-size: 20px;
+}
+
+.mysp2 {
+    font-size: 15px;
+    color: red;
+    font-weight: 650;
+}
+
+.myimp {
+    padding-left: 50px;
+}
+
+.myimp1 {
+    padding-left: 50px;
+    padding-top: 5px;
+}
+
+.ph2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-right: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    margin-top: 30px;
+    border-radius: 10px;
+    padding-top: 50px;
+    height: 160px;
+}
+
+.myh11 {
+    font-size: 20px;
+}
+
+.mysp3 {
+    font-size: 15px;
+    color: red;
+    font-weight: 650;
+}
+
+.mysec9 {
+    margin-top: 530px;
+    background-color: #1e1e1e;
+    height: 80px;
+}
+
+.myh12 {
+    color: white;
+    padding-left: 200px;
+    padding-top: 28px;
+    font-size: 20px;
+    font-weight: 650;
+}
+
+.myp1 {
+    margin-bottom: 50px;
+}
+
+.mysecp {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 80px;
+    margin: auto;
+    width: 85%;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.mybtn5:hover {
+    background-color: white;
+    color: black;
+}
+
+.myb {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.mybt {
+    background-color: #1e1e1e;
+    color: white;
+    margin-left: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.mybt:hover {
+    background-color: rgb(188, 165, 165);
+    color: black;
+}
+
+.mybt1 {
+    background-color: red;
+    color: white;
+    margin-left: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.mybt1:hover {
+    background-color: #1e1e1e;
+}
+
+.mysec10 {
+    margin-top: 50px;
+    background-color: #1e1e1e;
+    height: 80px;
+}
+
+.mybtnp {
+    font-size: 20px;
+    background-color: white;
+    border: none;
+    margin-top: 100px;
+    height: 40px;
+    width: 260px;
+}
+
+.properties {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.properties2 {
+    background-color: white;
+    height: 490px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+}
+
+.a {
+    margin-top: 40px;
+    background-color: #fbd9cf;
+    font-size: 18px;
+    width: 140px;
+    padding-left: 25px;
+    font-weight: 550;
+    border-radius: 5px;
+}
+
+.single {
+    width: 100%;
+    height: 490px;
+}
+
+.Street {
+    padding-top: 10px;
+    font-weight: 650;
+    font-size: 28px;
+}
+
+.mypara {
+    padding-top: 30px;
+    font-size: 16px;
+    font-weight: 450;
+}
+
+.mycontact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
+}
+
+.myc1 {
+    font-size: 25px;
+    font-weight: 550;
+    color: rgb(83, 169, 169);
+}
+
+.myc {
+    font-size: 40px;
+    font-weight: 700;
+    padding-top: 20px;
+}
+
+.mypc {
+    padding-top: 30px;
+    font-size: 18px;
+    font-weight: 450;
+}
+
+.phc {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-right: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    margin-top: 30px;
+    border-radius: 10px;
+    padding-top: 34px;
+    height: 120px;
+    width: 370px;
+    margin-top: 40px;
+}
+.phc1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-right: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);
+    margin-top: 30px;
+    border-radius: 10px;
+    padding-top: 34px;
+    height: 120px;
+    width: 370px;
+    margin-top: 40px;
+}
+.contact{
+    margin-top: 50px;
+}
